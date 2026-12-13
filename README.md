@@ -60,7 +60,7 @@ public/          foto e telas dos projetos
 |---|---|
 | Textos, serviços, skills e mensagens de contato | [content/pt.ts](content/pt.ts) e [content/en.ts](content/en.ts) |
 | Telefone, e-mail e LinkedIn | [content/shared.ts](content/shared.ts) |
-| Imagens dos serviços | [public/](public/) |
+| Imagens dos serviços | [public/](public/): as que terminam em `-en` aparecem na versão em inglês |
 | Cores, fontes e estilo | [DESIGN.md](DESIGN.md) e [app/globals.css](app/globals.css) |
 
 Os dois idiomas seguem o mesmo formato ([content/types.ts](content/types.ts)): se faltar um texto em um deles, o build falha.

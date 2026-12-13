@@ -3,17 +3,16 @@
 import Image from "next/image";
 import { useRef, useState } from "react";
 import frame from "@/components/sections/Services.module.css";
+import { Lightbox, type LightboxLabels, type Shot } from "./Lightbox";
 import styles from "./Mockup.module.css";
 
 type Device = "desktop" | "mobile";
-type Shot = { src: string; alt: string; width: number; height: number };
-export type ZoomLabels = { zoomDesktop: string; zoomMobile: string; close: string };
+export type ZoomLabels = LightboxLabels & { zoomDesktop: string; zoomMobile: string };
 
 /** Screenshots in a laptop and a phone. Clicking either one enlarges it. */
 export function Mockup({ desktop, mobile, labels }: { desktop: Shot; mobile: Shot; labels: ZoomLabels }) {
   const [zoomed, setZoomed] = useState<Device>("desktop");
   const dialog = useRef<HTMLDialogElement>(null);
-  const shot = zoomed === "desktop" ? desktop : mobile;
 
   const zoom = (device: Device) => {
     setZoomed(device);
@@ -34,13 +33,7 @@ export function Mockup({ desktop, mobile, labels }: { desktop: Shot; mobile: Sho
         </div>
       </div>
 
-      {/* Clicking anywhere inside the dialog closes it, and so does Esc. */}
-      <dialog ref={dialog} className={styles.dialog} aria-label={shot.alt} onClick={() => dialog.current?.close()}>
-        <Image key={shot.src} {...shot} alt={shot.alt} quality={92} sizes="95vw" />
-        <button type="button" className="button" autoFocus>
-          {labels.close}
-        </button>
-      </dialog>
+      <Lightbox ref={dialog} shots={[zoomed === "desktop" ? desktop : mobile]} index={0} onStep={() => {}} labels={labels} />
     </>
   );
 }

@@ -24,13 +24,14 @@ export const en: Content = {
   services: {
     title: "Services",
     demoLabel: "Demo example",
-    zoom: { zoomDesktop: "Enlarge the computer screen", zoomMobile: "Enlarge the phone screen", previous: "Previous", next: "Next", close: "Close" },
+    zoom: { zoomDesktop: "Enlarge the computer screen", zoomMobile: "Enlarge the phone screen", previous: "Previous", next: "Next", close: "Close", drag: "Drag the image to see the whole screen." },
+    imageSuffix: "-en",
     featured: {
       name: "Web applications",
       badge: "Personal project",
       problem: "My workout lives on paper and I can't tell if I'm progressing.",
       delivery:
-        "FitFlow: a web app to plan workouts, log weights, organize your diet and track progress, on phone or desktop.",
+        "FitFlow: a web app to plan workouts, log weights, organize your diet and track progress, on phone or desktop. The app is in Portuguese.",
       screensLabel: "FitFlow screens",
       screens: [
         { id: "home", label: "Home", alt: "FitFlow home screen with today's workout and achievements (in Portuguese)" },
@@ -46,16 +47,16 @@ export const en: Content = {
         problem: "The client signed and I still have to type everything into the CRM and spreadsheet.",
         delivery:
           "Once it's signed, it's logged: the automation fills your CRM and spreadsheet and attaches the contract, with no typing.",
-        desktopAlt: "Example: deal filled in on the CRM and the new client in the sales spreadsheet (in Portuguese)",
-        mobileAlt: "Example: contract signed on a phone (in Portuguese)",
+        desktopAlt: "Example: deal filled in on the CRM and the new client in the sales spreadsheet",
+        mobileAlt: "Example: contract signed on a phone",
       },
       {
         kind: "dashboard",
         name: "Sales dashboard",
         problem: "To know how much I sold this month, I have to merge several spreadsheets.",
         delivery: "One panel with your sales, revenue and contracts, updated automatically.",
-        desktopAlt: "Example: dashboard with revenue, contracts, weekly sales and funnel, with made-up numbers (in Portuguese)",
-        mobileAlt: "Example: today's sales on a phone, with made-up numbers (in Portuguese)",
+        desktopAlt: "Example: dashboard with revenue, contracts, weekly sales and funnel, with made-up numbers",
+        mobileAlt: "Example: today's sales on a phone, with made-up numbers",
       },
       {
         kind: "crm",
@@ -64,9 +65,9 @@ export const en: Content = {
         delivery: "A CRM built around your process, with a sales pipeline, each client's history and reports.",
         more: "See all 3 screens",
         screens: [
-          { title: "Sales pipeline", alt: "Example: sales pipeline with key figures and 12 made-up deals (in Portuguese)" },
-          { title: "Client record", alt: "Example: a made-up client's record with stage, history and tasks (in Portuguese)" },
-          { title: "Reports", alt: "Example: monthly revenue, lead sources and team, with made-up numbers (in Portuguese)" },
+          { title: "Sales pipeline", alt: "Example: sales pipeline with key figures and 12 made-up deals" },
+          { title: "Client record", alt: "Example: a made-up client's record with stage, history and tasks" },
+          { title: "Reports", alt: "Example: monthly revenue, lead sources and team, with made-up numbers" },
         ],
       },
     ],

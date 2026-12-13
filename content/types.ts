@@ -34,7 +34,9 @@ export type Content = {
   services: {
     title: string;
     demoLabel: string;
-    zoom: { zoomDesktop: string; zoomMobile: string; previous: string; next: string; close: string };
+    zoom: { zoomDesktop: string; zoomMobile: string; previous: string; next: string; close: string; drag: string };
+    /** Added to the demo image names: each language has its own screens. */
+    imageSuffix: "" | "-en";
     featured: FeaturedProject;
     items: Service[];
   };

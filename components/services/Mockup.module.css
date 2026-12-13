@@ -11,38 +11,3 @@
 .open:focus-visible {
   outline-offset: -4px;
 }
-
-.dialog {
-  width: min(95vw, 90rem);
-  max-height: 95vh;
-  padding: 1rem;
-  border: 1px solid var(--yellow);
-  border-radius: 14px;
-  background: var(--surface);
-  color: var(--text);
-  text-align: center;
-  cursor: zoom-out;
-}
-
-.dialog::backdrop {
-  background: rgb(0 0 0 / 0.85);
-}
-
-.dialog img {
-  display: block;
-  width: auto;
-  max-width: 100%;
-  height: auto;
-  max-height: calc(95vh - 7rem);
-  margin: 0 auto 1rem;
-}
-
-/* A <button> does not inherit the text color on its own. */
-.dialog button {
-  color: var(--text);
-  cursor: pointer;
-}
-
-.dialog button:hover {
-  color: var(--bg);
-}

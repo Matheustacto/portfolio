@@ -32,6 +32,11 @@ figure {
   margin: 0;
 }
 
+/* The page stays still behind an enlarged screenshot. */
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
 ul {
   padding: 0;
   list-style: none;
