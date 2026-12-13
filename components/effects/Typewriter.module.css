@@ -1,0 +1,35 @@
+.title {
+  font-size: clamp(1.875rem, 4.8vw, 3.25rem);
+  line-height: 1.15;
+}
+
+.highlight {
+  color: var(--yellow);
+  font-style: normal;
+}
+
+.cursor {
+  display: inline-block;
+  width: 0.1em;
+  height: 0.95em;
+  margin-right: -0.1em;
+  vertical-align: -0.12em;
+  background: var(--yellow);
+  animation: blink 1s steps(1) infinite;
+}
+
+.rest {
+  visibility: hidden;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor {
+    display: none;
+  }
+}

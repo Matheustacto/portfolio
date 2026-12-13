@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+.env*
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
+
+# Anotações internas, ficam só no computador
+CONTENT.md

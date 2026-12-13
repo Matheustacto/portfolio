@@ -1,0 +1,64 @@
+.about {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 4rem;
+}
+
+/* Photo with an offset frame in the site's three colors. */
+.photo {
+  position: relative;
+  width: min(100%, 24rem);
+  margin-inline: auto;
+}
+
+.photo::before {
+  content: "";
+  position: absolute;
+  inset: 1.25rem -1.25rem -1.25rem 1.25rem;
+  border-radius: 18px;
+  background: linear-gradient(135deg, var(--yellow), var(--red), var(--blue));
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  padding: 3px;
+}
+
+.photo img {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+}
+
+.story {
+  margin-top: 1rem;
+  color: var(--muted);
+  font-size: 1.125rem;
+}
+
+.facts {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.facts li {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.9rem 1.25rem;
+  border: 1px solid rgb(255 255 255 / 0.3);
+  border-radius: 12px;
+  background: var(--surface);
+  font-weight: 700;
+}
+
+@media (min-width: 52rem) {
+  .about {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5rem;
+  }
+}

@@ -1,0 +1,55 @@
+.bar {
+  position: fixed;
+  inset: 0.75rem 0.75rem auto;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  pointer-events: none;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.875rem;
+}
+
+.pill {
+  display: flex;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  border: 1px solid rgb(255 255 255 / 0.2);
+  border-radius: 999px;
+  background: var(--surface);
+  pointer-events: auto;
+}
+
+.pill a {
+  display: grid;
+  place-items: center;
+  min-width: 2.75rem;
+  height: 2.25rem;
+  padding-inline: 0.5rem;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+.pill a:hover {
+  color: var(--yellow);
+}
+
+.pill a[aria-current] {
+  background: var(--text);
+  color: var(--bg);
+  font-weight: 700;
+}
+
+/* On phones the section links sit at the bottom, within reach of the thumb. */
+.sections {
+  position: fixed;
+  inset: auto 0.75rem 0.75rem;
+  justify-content: space-around;
+}
+
+@media (min-width: 40rem) {
+  .sections {
+    position: static;
+  }
+}

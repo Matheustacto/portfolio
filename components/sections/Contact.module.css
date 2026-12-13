@@ -1,0 +1,30 @@
+.contact {
+  text-align: center;
+}
+
+.lead {
+  margin-top: 1rem;
+  color: var(--muted);
+  font-size: 1.125rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+@media (max-width: 30rem) {
+  .actions {
+    flex-direction: column;
+  }
+}
+
+.address {
+  margin-top: 1.5rem;
+  color: var(--muted);
+  font-size: 0.9375rem;
+  user-select: all;
+}

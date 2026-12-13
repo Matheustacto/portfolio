@@ -1,0 +1,52 @@
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100svh;
+  padding-block: 7rem 5rem;
+  text-align: center;
+}
+
+.greeting {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: clamp(1rem, 3vw, 1.25rem);
+}
+
+/* Outlined name: the stroke is painted first and the fill covers its inner half. */
+.name {
+  margin: 0.5rem 0 1.5rem;
+  color: var(--bg);
+  font-size: clamp(2.75rem, 11vw, 7rem);
+  font-weight: 700;
+  line-height: 1.1;
+  -webkit-text-stroke: 4px var(--text);
+  paint-order: stroke fill;
+}
+
+.social {
+  display: flex;
+  gap: 1rem;
+}
+
+.down {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  margin-top: 3.5rem;
+  border-radius: 999px;
+  animation: bob 1.8s ease-in-out infinite;
+}
+
+@keyframes bob {
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .down {
+    animation: none;
+  }
+}
