@@ -23,12 +23,10 @@ export const pt: Content = {
   },
   services: {
     title: "Serviços",
-    demoLabel: "Exemplo demonstrativo",
     zoom: { zoomDesktop: "Ampliar a tela do computador", zoomMobile: "Ampliar a tela do celular", previous: "Anterior", next: "Próxima", close: "Fechar", drag: "Arraste a imagem para ver a tela toda." },
     imageSuffix: "",
     featured: {
       name: "Aplicativos web",
-      badge: "Projeto próprio",
       problem: "Meu treino fica no papel e eu não sei se estou evoluindo.",
       delivery:
         "FitFlow: app web para montar treinos, registrar cargas, organizar a dieta e acompanhar a evolução, no celular ou no computador.",

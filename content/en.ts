@@ -23,12 +23,10 @@ export const en: Content = {
   },
   services: {
     title: "Services",
-    demoLabel: "Demo example",
     zoom: { zoomDesktop: "Enlarge the computer screen", zoomMobile: "Enlarge the phone screen", previous: "Previous", next: "Next", close: "Close", drag: "Drag the image to see the whole screen." },
     imageSuffix: "-en",
     featured: {
       name: "Web applications",
-      badge: "Personal project",
       problem: "My workout lives on paper and I can't tell if I'm progressing.",
       delivery:
         "FitFlow: a web app to plan workouts, log weights, organize your diet and track progress, on phone or desktop. The app is in Portuguese.",

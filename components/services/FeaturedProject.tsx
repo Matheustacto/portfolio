@@ -20,7 +20,6 @@ export function FeaturedProject({ project, zoom }: { project: Content["services"
       />
 
       <h3>{project.name}</h3>
-      <p className={styles.badge}>{project.badge}</p>
       <blockquote className={styles.problem}>“{project.problem}”</blockquote>
       <p className={styles.delivery}>{project.delivery}</p>
 

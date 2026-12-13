@@ -38,7 +38,6 @@ export function Services({ services }: { services: Content["services"] }) {
                 />
               )}
               <h3>{service.name}</h3>
-              <p className={styles.demo}>{services.demoLabel}</p>
               <blockquote className={styles.problem}>“{service.problem}”</blockquote>
               <p className={styles.delivery}>{service.delivery}</p>
             </Reveal>

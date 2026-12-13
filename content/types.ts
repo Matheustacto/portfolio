@@ -15,7 +15,6 @@ export type ScreenId = "home" | "workouts" | "diet" | "progress";
 
 export type FeaturedProject = {
   name: string;
-  badge: string;
   problem: string;
   delivery: string;
   screensLabel: string;
@@ -33,7 +32,6 @@ export type Content = {
   welcome: { before: string; highlight: string; after: string; intro: string };
   services: {
     title: string;
-    demoLabel: string;
     zoom: { zoomDesktop: string; zoomMobile: string; previous: string; next: string; close: string; drag: string };
     /** Added to the demo image names: each language has its own screens. */
     imageSuffix: "" | "-en";
