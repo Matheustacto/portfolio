@@ -2,7 +2,7 @@
 
 Do processo manual ao automatizado. Este é o código do meu site: automações, integração de CRMs e sistemas web, em português e inglês.
 
-[LinkedIn](https://www.linkedin.com/in/matheus-tacto-zapella-7703292b7)
+**Site no ar:** [matheustacto.vercel.app](https://matheustacto.vercel.app) · [LinkedIn](https://www.linkedin.com/in/matheus-tacto-zapella-7703292b7)
 
 ## O que tem no site
 
