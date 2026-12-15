@@ -7,13 +7,13 @@ const message =
 export const pt: Content = {
   htmlLang: "pt-BR",
   meta: {
-    title: "Matheus Tacto: automações, CRM e sistemas web",
+    title: "Matheus Tacto | Portfólio",
     description:
       "Crio automações, integro CRMs e desenvolvo sistemas web para empresas que perdem tempo passando dados de um lugar para outro.",
   },
   languageLabel: "Idioma",
   nav: { label: "Seções", services: "Serviços", skills: "Skills", about: "Sobre", contact: "Contato" },
-  hero: { greeting: "Opa! Meu nome é", social: "Fale comigo", scroll: "Rolar para baixo" },
+  hero: { greeting: "Prazer! Meu nome é", social: "Fale comigo", scroll: "Rolar para baixo" },
   welcome: {
     before: "Do processo manual ao ",
     highlight: "automatizado",

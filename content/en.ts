@@ -7,7 +7,7 @@ const message =
 export const en: Content = {
   htmlLang: "en",
   meta: {
-    title: "Matheus Tacto: automations, CRM and web systems",
+    title: "Matheus Tacto | Portfolio",
     description:
       "I build automations, integrate CRMs and develop web systems for companies that lose time moving data from one place to another.",
   },
