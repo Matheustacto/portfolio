@@ -14,7 +14,9 @@ export function startParticles() {
   type Dot = Point & { vx: number; vy: number; r: number };
 
   const linkDistance = 130;
-  const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // Phones often have "reduce motion" or battery saver on, which used to freeze the background.
+  // The dots keep drifting, only slower, so the page is never static.
+  const speed = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0.4 : 1;
   const pointer = { x: -999, y: -999 };
   let dots: Dot[] = [];
   let width = 0;
@@ -71,8 +73,8 @@ export function startParticles() {
     // Changing language replaces the canvas; the old loop ends here.
     if (!canvas!.isConnected) return stop();
     for (const dot of dots) {
-      dot.x += dot.vx;
-      dot.y += dot.vy;
+      dot.x += dot.vx * speed;
+      dot.y += dot.vy * speed;
       if (dot.x < 0 || dot.x > width) dot.vx *= -1;
       if (dot.y < 0) dot.vy = Math.abs(dot.vy);
       if (dot.y > height) dot.vy = -Math.abs(dot.vy);
@@ -93,8 +95,6 @@ export function startParticles() {
 
   resize();
   window.addEventListener("resize", resize);
-  if (!still) {
-    window.addEventListener("pointermove", move);
-    requestAnimationFrame(tick);
-  }
+  window.addEventListener("pointermove", move);
+  requestAnimationFrame(tick);
 }
