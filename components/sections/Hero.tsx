@@ -14,6 +14,7 @@ export function Hero({ hero, contact }: Props) {
     <section id="home" className={`container ${styles.hero}`}>
       <p className={styles.greeting}>{hero.greeting}</p>
       <h1 className={styles.name}>{brand}</h1>
+      <p className={styles.tagline}>{hero.tagline}</p>
       <ul className={styles.social} aria-label={hero.social}>
         {(["linkedin", "whatsapp", "email"] as const).map((key) => (
           <li key={key}>

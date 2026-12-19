@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Poppins, Space_Mono } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { notFound } from "next/navigation";
 import { getContent, isLocale, locales } from "@/content";
 import "../globals.css";
@@ -53,7 +54,10 @@ export default async function LocaleLayout({ children, params }: Props) {
       lang={getContent(locale).htmlLang}
       data-scroll-behavior="smooth"
       className={`${sans.variable} ${mono.variable}`}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }

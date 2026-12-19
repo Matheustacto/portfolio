@@ -8,7 +8,7 @@ type ServiceText = { name: string; problem: string; delivery: string };
 export type Service = ServiceText &
   (
     | { kind: ShotKind; desktopAlt: string; mobileAlt: string }
-    | { kind: "crm"; more: string; screens: { title: string; alt: string }[] }
+    | { kind: "crm" | "landing"; more: string; screens: { title: string; alt: string }[] }
   );
 
 export type ScreenId = "home" | "workouts" | "diet" | "progress";
@@ -28,7 +28,7 @@ export type Content = {
   meta: { title: string; description: string };
   languageLabel: string;
   nav: { label: string; services: string; skills: string; about: string; contact: string };
-  hero: { greeting: string; social: string; scroll: string };
+  hero: { greeting: string; tagline: string; social: string; scroll: string };
   welcome: { before: string; highlight: string; after: string; intro: string };
   services: {
     title: string;

@@ -13,7 +13,7 @@ export const en: Content = {
   },
   languageLabel: "Language",
   nav: { label: "Sections", services: "Services", skills: "Skills", about: "About", contact: "Contact" },
-  hero: { greeting: "Hi! My name is", social: "Get in touch", scroll: "Scroll down" },
+  hero: { greeting: "Hi! My name is", tagline: "Automations, CRM integration and web systems for businesses", social: "Get in touch", scroll: "Scroll down" },
   welcome: {
     before: "From manual work to ",
     highlight: "automated",
@@ -68,6 +68,19 @@ export const en: Content = {
           { title: "Reports", alt: "Example: monthly revenue, lead sources and team, with made-up numbers" },
         ],
       },
+      {
+        kind: "landing",
+        name: "Landing pages",
+        problem: "I need a page that presents my project and convinces whoever lands on it.",
+        delivery: "Pages for desktop and mobile, with a look made to fit your project.",
+        more: "See the 4 screens",
+        screens: [
+          { title: "Top of the page", alt: "Top of the Divertidamente Amazônia landing page, with a headline and event photos (in Portuguese)" },
+          { title: "Impact", alt: "Results section of the landing page, with numbers, bars per year and an indicators table (in Portuguese)" },
+          { title: "The three journeys", alt: "Section about the project's three journeys, with text, numbers and photos (in Portuguese)" },
+          { title: "In the press", alt: "Press section, with counters by type and a list of articles (in Portuguese)" },
+        ],
+      },
     ],
   },
   skills: {
@@ -100,7 +113,7 @@ export const en: Content = {
     title: "This is me:",
     photoAlt: "Matheus Tacto, wearing a black polo shirt with arms crossed",
     story:
-      "I've been working in tech since February 2024, building automations, AI solutions and CRM integrations. I'm studying Software Engineering and keep learning so I can solve bigger problems.",
+      "I've been working in tech since February 2024, building automations, AI solutions and CRM integrations. I keep learning so I can solve bigger problems.",
     facts: [
       { text: "Working in tech since February 2024" },
       { text: "Software Engineer" },

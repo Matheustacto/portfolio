@@ -13,7 +13,7 @@ export const pt: Content = {
   },
   languageLabel: "Idioma",
   nav: { label: "Seções", services: "Serviços", skills: "Skills", about: "Sobre", contact: "Contato" },
-  hero: { greeting: "Prazer! Meu nome é", social: "Fale comigo", scroll: "Rolar para baixo" },
+  hero: { greeting: "Prazer! Meu nome é", tagline: "Automações, integração de CRM e sistemas web para empresas", social: "Fale comigo", scroll: "Rolar para baixo" },
   welcome: {
     before: "Do processo manual ao ",
     highlight: "automatizado",
@@ -68,6 +68,19 @@ export const pt: Content = {
           { title: "Relatórios", alt: "Exemplo: receita por mês, origem dos contatos e equipe, com números fictícios" },
         ],
       },
+      {
+        kind: "landing",
+        name: "Landing pages",
+        problem: "Preciso de uma página que apresente meu projeto e convença quem chega.",
+        delivery: "Páginas para computador e celular, com visual feito sob medida para o seu projeto.",
+        more: "Ver as 4 telas",
+        screens: [
+          { title: "Início", alt: "Início da landing page do projeto Divertidamente Amazônia, com título e fotos de eventos" },
+          { title: "Nosso impacto", alt: "Seção de resultados da landing page, com números, barras por ano e tabela de indicadores" },
+          { title: "As três jornadas", alt: "Seção das três jornadas do projeto, com texto, números e fotos" },
+          { title: "Na mídia", alt: "Seção de publicações na imprensa, com contadores por tipo e lista de matérias" },
+        ],
+      },
     ],
   },
   skills: {
@@ -100,7 +113,7 @@ export const pt: Content = {
     title: "Esse sou eu:",
     photoAlt: "Matheus Tacto, de camisa polo preta e braços cruzados",
     story:
-      "Atuo com tecnologia desde fevereiro de 2024, desenvolvendo automações, soluções com IA e integrações de CRM. Curso Engenharia de Software e sigo estudando para resolver problemas cada vez maiores.",
+      "Atuo com tecnologia desde fevereiro de 2024, desenvolvendo automações, soluções com IA e integrações de CRM. Sigo estudando para resolver problemas cada vez maiores.",
     facts: [
       { text: "Atuando com tecnologia desde fevereiro de 2024" },
       { text: "Engenheiro de Software" },

@@ -5,10 +5,12 @@ import { Mockup } from "@/components/services/Mockup";
 import type { Content, ShotKind } from "@/content/types";
 import styles from "./Services.module.css";
 
-// Demo screens, one file per language: name.png and name-en.png.
+// Demo screens come in one file per language (name.png and name-en.png).
 const shots: Record<ShotKind, string> = { contracts: "/contrato/contrato", dashboard: "/dashboard/dashboard" };
 // Same order as the titles and descriptions in the content files.
 const crmShots = ["/crm/crm-funil", "/crm/crm-cliente", "/crm/crm-relatorios"];
+// The landing page is a real site in Portuguese, so both languages share its files.
+const landingShots = ["/landing/landing-computador.webp", "/landing/landing-impacto.webp", "/landing/landing-jornadas.webp", "/landing/landing-midia.webp"];
 
 /** The real project first, then the demo services. */
 export function Services({ services }: { services: Content["services"] }) {
@@ -24,9 +26,9 @@ export function Services({ services }: { services: Content["services"] }) {
         {services.items.map((service) => (
           <li key={service.kind}>
             <Reveal className={styles.service}>
-              {service.kind === "crm" ? (
+              {"screens" in service ? (
                 <Gallery
-                  shots={service.screens.map((screen, index) => ({ ...screen, src: `${crmShots[index]}${services.imageSuffix}.png` }))}
+                  shots={service.screens.map((screen, index) => ({ ...screen, src: service.kind === "crm" ? `${crmShots[index]}${services.imageSuffix}.png` : landingShots[index] }))}
                   more={service.more}
                   labels={{ ...services.zoom, open: services.zoom.zoomDesktop }}
                 />
