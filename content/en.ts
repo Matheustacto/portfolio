@@ -100,11 +100,11 @@ export const en: Content = {
     title: "This is me:",
     photoAlt: "Matheus Tacto, wearing a black polo shirt with arms crossed",
     story:
-      "I've been working in tech since June 2025, building automations, AI solutions and CRM integrations. I'm studying Software Engineering and keep learning so I can solve bigger problems.",
+      "I've been working in tech since February 2024, building automations, AI solutions and CRM integrations. I'm studying Software Engineering and keep learning so I can solve bigger problems.",
     facts: [
-      { icon: "💻", text: "Working in tech since June 2025" },
-      { icon: "🎓", text: "Studying Software Engineering" },
-      { icon: "📜", text: "15+ courses" },
+      { text: "Working in tech since February 2024" },
+      { text: "Software Engineer" },
+      { text: "I turn repetitive tasks into automatic processes" },
     ],
   },
   contact: {

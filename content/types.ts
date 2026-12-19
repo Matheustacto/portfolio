@@ -45,7 +45,7 @@ export type Content = {
     next: string;
     items: Skill[];
   };
-  about: { title: string; photoAlt: string; story: string; facts: { icon: string; text: string }[] };
+  about: { title: string; photoAlt: string; story: string; facts: { text: string }[] };
   contact: {
     title: string;
     lead: string;

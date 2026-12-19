@@ -100,11 +100,11 @@ export const pt: Content = {
     title: "Esse sou eu:",
     photoAlt: "Matheus Tacto, de camisa polo preta e braços cruzados",
     story:
-      "Atuo com tecnologia desde junho de 2025, desenvolvendo automações, soluções com IA e integrações de CRM. Curso Engenharia de Software e sigo estudando para resolver problemas cada vez maiores.",
+      "Atuo com tecnologia desde fevereiro de 2024, desenvolvendo automações, soluções com IA e integrações de CRM. Curso Engenharia de Software e sigo estudando para resolver problemas cada vez maiores.",
     facts: [
-      { icon: "💻", text: "Atuando com tecnologia desde junho de 2025" },
-      { icon: "🎓", text: "Cursando Engenharia de Software" },
-      { icon: "📜", text: "Mais de 15 cursos" },
+      { text: "Atuando com tecnologia desde fevereiro de 2024" },
+      { text: "Engenheiro de Software" },
+      { text: "Transformo tarefas repetitivas em processos automáticos" },
     ],
   },
   contact: {

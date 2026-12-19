@@ -24,7 +24,6 @@ export function About({ about }: { about: Content["about"] }) {
         <ul className={styles.facts}>
           {about.facts.map((fact) => (
             <li key={fact.text}>
-              <span aria-hidden="true">{fact.icon}</span>
               {fact.text}
             </li>
           ))}
